@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="André Neiva - Mestre de Obra especializado em construção, reforma e acabamento. 15 anos de experiência na construção civil.">
+    <meta name="keywords" content="mestre de obra, construção civil, reforma, acabamento, pedreiro, construção">
+    <meta name="author" content="André Neiva">
+    <title>Sobre - André Neiva - Mestre de Obra</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSIjRkY2RjAwIi8+CjxwYXRoIGQ9Ik04IDE2TDE2IDhMMjQgMTZWMjRIOFYxNloiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Correções específicas para o layout da seção about */
+        .about__container {
+            display: grid !important;
+            grid-template-columns: 1fr 1fr !important;
+            gap: 2rem !important;
+            align-items: start !important;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .about__data {
+            min-width: 0 !important;
+            word-wrap: break-word !important;
+            overflow-wrap: break-word !important;
+        }
+
+        .about__description {
+            max-width: 100% !important;
+            word-wrap: break-word !important;
+            overflow-wrap: break-word !important;
+            white-space: normal !important;
+        }
+
+        /* Responsivo para mobile */
+        @media screen and (max-width: 768px) {
+            .about__container {
+                grid-template-columns: 1fr !important;
+                gap: 2rem !important;
+            }
+
+            .about__image {
+                order: -1;
+                justify-self: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <i class="fas fa-hard-hat"></i>
+                <span>André Neiva</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">Início</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="sobre.html" class="nav__link active-link">Sobre</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="servicos.html" class="nav__link">Serviços</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="obras.html" class="nav__link">Obras</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="contato.html" class="nav__link">Contato</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+        <!-- About -->
+        <section class="about section" id="about">
+            <h2 class="section__title">Sobre Mim</h2>
+            <span class="section__subtitle">Conheça minha trajetória profissional</span>
+
+            <div class="about__container container grid">
+                <div class="about__image">
+                    <img src="images/foto.jpg" alt="André Neiva - Mestre de Obra" class="about__img"
+                         style="display: block !important; visibility: visible !important; opacity: 1 !important;"
+                         onerror="this.onerror=null; this.src='images/hero-construction.jpg'; console.log('Erro ao carregar foto.jpg, usando imagem alternativa');"
+                         onload="console.log('Imagem carregada com sucesso!');">
+                    <div class="about__experience">
+                        <span class="about__experience-number">15</span>
+                        <span class="about__experience-text">Anos de<br>Experiência</span>
+                    </div>
+                </div>
+
+                <div class="about__data">
+                    <div class="about__info">
+                        <h3 class="about__title">André Neiva</h3>
+                        <span class="about__profession">Mestre de Obra Especializado</span>
+                        
+                        <p class="about__description">
+                            Com mais de 15 anos de experiência prática na construção civil, sou especializado em 
+                            gerenciar cronogramas e garantir a qualidade em cada etapa da obra.
+                        </p>
+                        
+                        <p class="about__description">
+                            Minha missão é transformar projetos em realidade, sempre priorizando 
+                            a segurança, qualidade e satisfação do cliente. Trabalho com 
+                            transparência, cumprindo prazos e orçamentos estabelecidos.
+                        </p>
+                    </div>
+
+
+                    <div class="about__buttons">
+                        <a href="contato.html" class="button">
+                            <i class="fas fa-calculator"></i>
+                            Solicitar Orçamento
+                        </a>
+                        <a href="https://wa.me/+5532988737379" class="button button--secondary">
+                            <i class="fab fa-whatsapp"></i>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
